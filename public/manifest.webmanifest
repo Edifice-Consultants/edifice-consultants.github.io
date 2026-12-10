@@ -1,0 +1,16 @@
+{
+  "name": "Edifice Consultants — The Nexus of Art & Technology",
+  "short_name": "Edifice Consultants",
+  "description": "Architectural consultancy, residential developments, coastal hospitality, and Edifice Home Appliances led by Principal Architect Faruk Ahmed (MIAB A-140), Dhaka.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07090E",
+  "theme_color": "#07090E",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

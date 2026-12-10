@@ -1,0 +1,10 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+.aistudio/
+public/assets/aistudio/id_card_700293b2.pdf
+*.log
+.env*
+!.env.example
