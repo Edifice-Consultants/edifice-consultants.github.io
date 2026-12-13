@@ -65,23 +65,23 @@ export const LivelyHeroSection: React.FC<LivelyHeroSectionProps> = ({
                 lift={false}
                 className="apple-glass-strong arch-frame rounded-3xl p-7 sm:p-10 space-y-5 max-w-3xl"
               >
-                <motion.p
+                <motion.h1
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.12, duration: 0.5, ease: APPLE_EASE }}
-                  className="text-xs font-mono tracking-wide text-[#FF6B47] font-semibold"
+                  className="font-display text-[clamp(3rem,7vw,6.25rem)] leading-[0.94] font-extrabold tracking-[-0.055em] text-white text-balance"
                 >
-                  {COMPANY_INFO.name} · {COMPANY_INFO.developmentArm}
-                </motion.p>
+                  {COMPANY_INFO.name}
+                </motion.h1>
 
-                <motion.h1
+                <motion.h2
                   initial={{ opacity: 0, y: 16 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.2, duration: 0.62, ease: APPLE_EASE }}
-                  className="font-display text-[clamp(2.25rem,4.6vw,4.1rem)] leading-[1.06] font-bold tracking-tight text-white text-balance"
+                  className="font-display text-[clamp(1.15rem,2vw,1.65rem)] leading-tight font-semibold tracking-tight text-[#FF6B47] text-balance"
                 >
-                  The Nexus of Art &amp; Technology
-                </motion.h1>
+                  {COMPANY_INFO.tagline}
+                </motion.h2>
 
                 <motion.p
                   initial={{ opacity: 0, y: 14 }}
